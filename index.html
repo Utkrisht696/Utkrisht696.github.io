@@ -1,0 +1,187 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Utkrisht Jain’s robotics research and engineering portfolio, from conversational humanoids at Swinburne to autonomous vessels and search and rescue."><title>Utkrisht Jain — Robotics & Mechatronics</title>
+<body style="margin:0">
+<div id="uj-home">
+<style>
+#uj-home{--ink:#173e34;--gold:#ffdc76;--line:#b8cbb9;--cream:#fffdf3;background:var(--cream);color:var(--ink);font:16px/1.5 Arial,sans-serif;container-type:inline-size}
+#uj-home *{box-sizing:border-box}
+#uj-home :is(h1,h2,h3,p){margin:0;color:inherit}
+#uj-home a,#uj-home button{font:inherit;color:inherit;text-decoration:none;cursor:pointer;background:none;border:0;padding:0}
+#uj-home :is(header,section,footer){width:min(1120px,90%);margin:auto}
+#uj-home :is(header,nav,footer,.links,.filters,.heading){display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#uj-home :is(header,footer,.heading){justify-content:space-between}
+#uj-home header{padding:19px 0}
+#uj-home :is(header,small,.filters,.links,footer){font: bold 13px/1.5 ui-monospace,monospace}
+#uj-home small{letter-spacing:1.4px;font-size:11px}
+#uj-home .logo{background:var(--ink);color:var(--gold);padding:6px 11px;box-shadow:3px 3px #84aa86;font-size:18px}
+#uj-home .hero{position:relative;background:linear-gradient(#d4ede2,#eef4d9);overflow:hidden;border-block:1px solid var(--line)}
+#uj-home .intro{position:relative;padding:clamp(36px,5cqw,76px) 0;width:53%}
+#uj-home canvas{position:absolute;width:53%;height:100%;right:0;bottom:0;image-rendering:pixelated}
+#uj-home h1{font: bold clamp(42px,7.4cqw,98px)/1.07 Arial;letter-spacing:-.075em;margin:10px 0 16px}
+#uj-home .intro p{max-width:440px;font-size:clamp(16px,1.65cqw,21px);line-height:1.4}
+#uj-home .links{margin-top:24px;gap:20px}
+#uj-home .cta{background:var(--ink);padding:12px 16px;color:var(--cream);box-shadow:3px 3px #84aa86}
+#uj-home .wins{background:var(--ink);color:var(--cream)}
+#uj-home .wins section{display:grid;grid-template-columns:repeat(3,1fr);padding:24px 0}
+#uj-home .wins a{display:grid;gap:2px;padding-left:8%;border-left:1px solid #62927d}
+#uj-home .wins a:first-child{border:0;padding:0}
+#uj-home .wins b{font:bold clamp(23px,3cqw,40px)/1.15 monospace;letter-spacing:-.06em;color:var(--gold)}
+#uj-home .wins span{font-size:clamp(13px,1.5cqw,18px)}
+#uj-home .wins small{color:#b9dbbb}
+#uj-home .heading{margin:38px 0 20px}
+#uj-home h2{font:bold clamp(30px,4cqw,49px)/1.1 Arial;letter-spacing:-.055em}
+#uj-home .filters{gap:4px}
+#uj-home .filters button{padding:9px 12px;border:1px solid var(--line)}
+#uj-home .filters [aria-pressed=true]{background:var(--ink);color:var(--cream)}
+#uj-home .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 19px}
+#uj-home .tile{display:block;text-align:left;min-width:0}
+#uj-home .media{overflow:hidden;position:relative;background:#dce9cd;aspect-ratio:1.72;margin-bottom:11px}
+#uj-home img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+#uj-home .tile:hover img{transform:scale(1.055)}
+#uj-home .media small{position:absolute;left:10px;bottom:10px;background:var(--gold);padding:4px 9px}
+#uj-home h3{font:bold 22px/1.25 Arial;letter-spacing:-.04em}
+#uj-home h3 span{float:right}
+#uj-home .tile p{font-size:15px;color:#476458;margin-top:4px}
+#uj-home .chip{display:grid;place-content:center;height:100%;background:radial-gradient(#90ae90 1px,transparent 1px) 0 0/12px 12px; font:bold 5cqw monospace}
+#uj-home footer{border-top:1px solid var(--line);margin-top:48px;padding:26px 0}
+#uj-home .case{margin:30px auto;padding-bottom:35px}
+#uj-home .case h2{margin:24px 0 14px}
+#uj-home .case p{max-width:66ch;font-size:18px;margin:14px 0}
+#uj-home .case img{height:auto;max-height:550px;object-fit:contain;background:#15362e;margin-top:24px}
+#uj-home a:hover{text-decoration:underline}
+#uj-home [hidden]{display:none!important}
+@container(max-width:800px){#uj-home .tiles{grid-template-columns:repeat(2,1fr)}#uj-home .links{gap:12px}}
+@container(max-width:630px){#uj-home .intro{width:100%;padding-bottom:170px}#uj-home canvas{width:100%;height:175px}#uj-home header{gap:5px}#uj-home nav{gap:12px}#uj-home .wins small{font-size:9px;letter-spacing:0}#uj-home .wins section{padding:16px 0}#uj-home .wins a{align-content:start}#uj-home .heading{margin-top:24px}#uj-home .filters button{padding:8px}#uj-home .tiles{gap:20px 10px}#uj-home h3{font-size:18px}#uj-home .tile p{font-size:13px}#uj-home .media small{font-size:9px;left:3px;bottom:3px;padding:2px 4px}#uj-home .media{aspect-ratio:1.23}}
+#uj-home .selector{display:flex;justify-content:center;gap:5px;flex-wrap:wrap;padding:9px;background:#e0ebdf;font:bold 13px monospace}
+#uj-home .selector a{padding:10px}
+#uj-home .selector [aria-current=true]{background:#173e34;color:#ffdc76}
+#uj-home .shutter{position:fixed;top:0;width:50%;height:100%;z-index:10;background:repeating-linear-gradient(90deg,#477867 0 14px,#548571 14px 17px);border:5px solid var(--ink);pointer-events:none}
+#uj-home{overflow:clip}
+#uj-home .intro{padding-bottom:clamp(50px,6cqw,90px)}
+@container(max-width:630px){#uj-home .intro{padding-bottom:185px}#uj-home .selector a{padding:7px 6px}}
+#uj-home .feature{display:flex;gap:5%;align-items:center;padding:24px 0}
+#uj-home .feature video{width:32%;height:300px;background:#142e28;object-fit:contain}
+#uj-home .feature div{max-width:490px}
+#uj-home .feature p{margin:12px 0}
+#uj-home .feature a{text-decoration:underline;font-weight:bold}
+#uj-home .case video{display:block;width:100%;max-height:68vh;background:#142e28;margin-top:20px}
+#uj-home .media img{object-position:50% 43%}
+#uj-home .tile[href="#flower"] img{object-position:50% 68%}
+#uj-home .tile[href="#sut"] img{object-position:50% 32%}
+#uj-home .chip{font-size:clamp(12px,2cqw,28px)}
+#uj-home.v1 .feature,#uj-home.v3 .feature{grid-column:1/-1}
+#uj-home.v1 .hero{grid-row:2/5}
+#uj-home.v1 .feature{grid-row:1}
+#uj-home.v3 .feature{grid-row:2}
+#uj-home.v3 .wins{grid-row:1;grid-column:2}
+@container(max-width:600px){#uj-home .feature{display:block}#uj-home .feature video{width:100%;height:320px;margin-bottom:16px}}
+#uj-home .funding{padding:18px 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+#uj-home .funding p{font-size:18px}
+#uj-home.v3 .funding{grid-column:1/-1}
+#uj-home.v1 .hero{grid-row:2/6}
+#uj-home.v1 .tile[href="#flower"] h3:after,#uj-home.v1 .tile[href="#arm"] h3:after{content:"Paid commission";display:block;font:12px monospace}
+#uj-home .feature video{width:52%;height:auto;aspect-ratio:16/9}
+#uj-home .feature div{flex:1}
+#uj-home .wins small{display:block;letter-spacing:.04em}
+#uj-home.v3 .wins b{grid-column:1/-1}
+#uj-home.v3 .wins span{grid-column:1/-1}
+#uj-home .tile[href="#sut"] img{object-position:center}
+@container(max-width:600px){#uj-home .feature video{width:100%;height:auto}#uj-home .wins small{font-size:10px;letter-spacing:0}}
+</style><link rel="stylesheet" href="cases.css">
+<header><a href="#home" class="logo">UJ.</a><nav><a href="#work">Projects</a><a href="#about">About</a><a href="mailto:utkrishtjain2000@gmail.com">Contact ↗</a></nav></header>
+<div class="overview">
+<div class="hero"><canvas width="208" height="120" aria-label="Pixel robotics studio with plants"></canvas>
+<section><div class="intro"><small>HUMANOID ROBOTICS</small><h1>Utkrisht Jain</h1><p>I’m a PhD researcher at Swinburne University of Technology. I develop conversational systems for humanoid robots and build autonomous vehicles.</p>
+<div class="links"><a class="cta" href="resume.html" target="_blank">Résumé ↗</a><a href="https://www.linkedin.com/in/kjainn/" target="_blank">LinkedIn ↗</a><a href="https://github.com/Utkrisht696">GitHub ↗</a><a href="mailto:utkrishtjain2000@gmail.com">Email ↗</a></div></div></section></div>
+<section class="feature"><video controls playsinline preload="metadata" poster="assets/coc-still.jpg" src="assets/coc.mp4"></video><div><small>HUMAN–ROBOT INTERACTION</small><h2>SUT-3PO</h2><p>How can a robot remember a conversation when someone returns days later? I study how humanoids recognise speakers, retrieve relevant details and adapt when information changes.</p><a href="#sut">Explore my research ↗</a></div></section><section class="funding"><small>RESEARCH FUNDING</small><p>A <strong>$50,000 grant</strong> from the Barbara Dicker Brain Sciences Foundation supports my research on conversational robotics for people living with dementia.</p></section><div class="wins"><section></section></div>
+<section id="work"><div class="heading"><h2>Projects <sup style="font:14px monospace"></sup></h2><div class="filters"></div></div><div class="tiles"></div></section>
+<section id="about"><div class="heading"><h2>About me</h2></div><p style="max-width:68ch">My work spans mechanical design, embedded control and robot perception. I led Wolf Brigade through both stages of the IEEE search and rescue competition, developed navigation systems for NU Marine and created ROS Zero to Hero for university students. My commissions include a mobile robot platform for AUSONIQ and kinetic sculpture for artist a German artist.</p></section></div>
+<section class="case" hidden></section>
+<footer><a href="mailto:utkrishtjain2000@gmail.com">utkrishtjain2000@gmail.com ↗</a><a href="#home">Back to top ↑</a></footer>
+<script src="projects.js"></script>
+<script>
+(()=>{
+const root=document.getElementById('uj-home'),q=s=>root.querySelector(s)
+const data=window.portfolioProjects
+const mode=0
+const canvas=q('canvas'),g=canvas.getContext('2d'),D='#163f39',M='#427666',S='#81b697',L='#c0dc99',W='#fffbe2',Y='#ffca54',O='#d47e3d',A='#9ccebb',B='#527f72'
+function r(x,y,w,h,c){g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),w,h)}
+function line(x,y,u,v,t,c){let n=Math.max(Math.abs(u-x),Math.abs(v-y),1);for(let i=0;i<=n;i++)r(x+(u-x)*i/n-t/2,y+(v-y)*i/n-t/2,t,t,c)}
+function box(x,y,w,h,c){r(x,y,w,h,D);r(x+2,y+2,w-4,h-4,c);r(x+2,y+2,w-4,2,W);r(x+2,y+h-4,w-4,2,c===Y?O:S)}
+function disc(x,y,n,c){for(let i=-n;i<=n;i++){let a=Math.round(Math.sqrt(n*n-i*i));r(x-a,y+i,a*2+1,1,c)}}
+function joint(x,y,n){disc(x,y,n,D);disc(x,y,n-2,W);disc(x,y,n-4,M);disc(x,y,2,Y)}
+function leaf(x,y,h){line(x,y,x,y-h,1,D);for(let j=3;j<h;j+=4){let k=j%8===3?1:-1;for(let i=0;i<7;i++){r(x+k*i,y-j-i,2,4,M);r(x+k*i,y-j-i,2,2,i>4?L:S)}}}
+function pot(x,y,h){leaf(x,y-8,h);leaf(x-5,y-9,h*.6);leaf(x+5,y-9,h*.75);box(x-8,y-11,16,12,O);r(x-9,y-10,18,3,Y)}
+function monitor(x,y){box(x,y,36,24,W);r(x+4,y+4,28,15,D);for(let i=0;i<5;i++)r(x+7+(i%2)*2,y+6+i*2,6+i*3,1,i===1?Y:L);r(x+16,y+24,5,4,D);r(x+10,y+27,17,2,D)}
+function arm(x,y,p){
+let a=x-19+Math.round(17*p),b=y-38-7*p,c=a+39,e=b-15+26*p
+box(x-16,y-8,32,10,W)
+for(let [x1,y1,x2,y2] of [[x,y-9,a,b],[a,b,c,e],[c,e,c+9,e+12]]){
+line(x1,y1,x2,y2,13,D);line(x1,y1,x2,y2,9,Y);line(x1,y1-3,x2,y2-3,2,W)}
+joint(x,y-9,9);joint(a,b,10);joint(c,e,8)
+box(c+1,e+10,17,9,W)
+for(let k of [-1,1]){line(c+9+k*7,e+18,c+9+k*7,e+25,3,D);line(c+9+k*7,e+25,c+9+k*4,e+28,3,D)}
+}
+function paint(){
+let p=Math.min(1,scrollY/Math.max(150,q('.hero').offsetHeight*.75))
+g.clearRect(0,0,208,120)
+for(let i=0;i<7;i++){r(28+i*29,0,1,99,'#bddbc9');r(25,7+i*15,183,1,'#bddbc9')}
+r(20,99,188,21,'#acccaa');r(20,99,188,2,M)
+for(let i=0;i<5;i++)r(20,105+i*5,188,1,S)
+for(let i=0;i<30;i++){g.globalAlpha=1-i/30;r(i,0,1,120,'#e1f1dd')}g.globalAlpha=1
+for(let x of [39,179]){r(x,0,1,14,M);r(x-6,13,13,6,O);r(x-7,12,15,3,Y);for(let k=-6;k<=6;k+=3){let h=9+(k*k+4)%13;r(x+k,16,1,h,M);for(let j=0;j<h;j+=4)r(x+k+(j%8?-2:0),16+j,3,3,j%8?S:M)}}
+if(mode===0||mode===3){
+r(32,91,165,5,D);r(33,91,163,2,Y);for(let x of [39,181])r(x,96,6,24,D)
+monitor(49,62);pot(183,90,20);pot(28,114,19)
+if(mode===0){arm(112,89,p);box(138,76,20,15,W);r(144,81,8,5,D);r(146,82,2,2,Y)}
+else{
+box(96,23,60,66,M);for(let i=0;i<8;i++){r(101,30+i*7,49,1,L);r(101+i*7,30,1,53,L)}
+for(let x of [104,147])for(let y of [31,80])disc(x,y,2,Y)
+for(let j=0;j<8;j++){r(109,41+j*4,34,2,W);r(111+j*4,38,2,36,W)}
+box(113,41,26,30,D);r(118,48,16,14,M);r(121,51,10,8,Y)
+let h=24+p*62;r(89,h,75,2,Y);r(89,h+2,75,1,W);r(85,h-3,5,8,D);r(163,h-3,5,8,D)
+}}
+if(mode===1){
+for(let i=0;i<8;i++){let x=12+(i*34+260-Math.round(p*56))%260;r(x,93,18,2,B);r(x,89,2,5,B)}
+let x=76+p*52;box(x-30,63,64,26,Y);box(x-20,49,41,17,W);r(x-14,53,31,8,D);for(let k of [-1,1]){r(x+k*8,55,4,4,L);joint(x+22*k,90,13);line(x+22*k,90,x+22*k+6*Math.sin(p*11),90+6*Math.cos(p*11),2,Y)}
+r(x-4,39,9,10,D);box(x-11,31,23,11,W);r(x-9,36,19,3,D);r(x-6,36,4,2,Y);for(let i=0;i<6;i++)r(x-14+i*5,69,2,7,M)
+pot(184,108,31);pot(32,114,14)}
+if(mode===2){
+for(let j=0;j<3;j++)for(let i=0;i<208;i+=3){let h=82+j*9+6*Math.sin(i/15+j+p);r(i,h,3,120-Math.floor(h),[A,S,M][j])}
+let x=111+21*p,b=56-29*p
+for(let k of [-1,1]){line(x,b,x+k*37,b-8,6,D);box(x+k*37-5,b-16,11,13,Y);r(x+k*37-19,b-18,39,2,D);line(x+k*12,b+6,x+k*20,b+23,3,D);r(x+k*20-6,b+22,14,3,D)}
+box(x-22,b-9,45,19,W);r(x-17,b-4,35,6,Y);box(x-8,b+7,17,13,M);disc(x,b+13,5,D);disc(x,b+13,2,L)
+for(let i=0;i<10;i++)r(x-4+Math.sin(i)*4,b+26+i*5,2,2,W)
+pot(32,114,19);pot(184,115,26)}
+if(mode===4){
+for(let x of [61,158]){r(x,0,8,110,M);r(x+2,0,2,110,W);for(let i=0;i<10;i++)r(x+1,(i*12+p*40)%108,6,2,D)}
+let b=96-24*p;box(57,b,114,10,Y);box(98,b-38,31,31,W);box(92,b-64,43,27,Y);r(96,b-58,35,14,D);for(let k of [-1,1]){r(112+k*9,b-54,4,6,L);joint(113+k*18,b-30,7);box(109+k*21,b-25,9,17,W);box(107+k*9,b-10,13,11,M)}
+r(112,b-73,2,10,D);disc(113,b-73,3,O);r(106,b-29,14,9,M);r(109,b-27,8,3,Y);pot(38,113,27);pot(185,107,16)}
+}
+paint();window.addEventListener('scroll',paint,{passive:true});window.addEventListener('resize',paint)
+const reduce=matchMedia('(prefers-reduced-motion:reduce)')
+const observer=new IntersectionObserver(entries=>{for(let e of entries)if(e.isIntersecting){
+let el=e.target;observer.unobserve(el);if(!reduce.matches)el.animate([[{transform:'scale(.83)',opacity:0},{transform:'none',opacity:1}],[{transform:'translateX(65px)',opacity:0},{transform:'none',opacity:1}],[{transform:'translateY(70px)',opacity:0},{transform:'none',opacity:1}],[{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0)'}],[{transform:'translateY(-55px)',opacity:0},{transform:'none',opacity:1}]][mode],{duration:520,delay:60*(Array.from(el.parentNode.children).indexOf(el)%3),easing:'ease-out',fill:'backwards'})
+}},{threshold:.08})
+function enter(el){
+if(reduce.matches)return
+if(mode===4){for(let k of [-1,1]){let door=document.createElement('div');door.className='shutter';door.style.left=k<0?'0':'50%';root.append(door);door.animate([{transform:'none'},{transform:'translateX('+100*k+'%)'}],{duration:680,easing:'ease-in-out'}).onfinish=()=>door.remove()}return}
+el.animate([[{transform:'scale(.65)',opacity:0},{transform:'none',opacity:1}],[{transform:'translateX(85%)',opacity:0},{transform:'none',opacity:1}],[{clipPath:'circle(0 at 50% 30%)'},{clipPath:'circle(130% at 50% 30%)'}],[{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0)'}]][mode],{duration:650,easing:mode===3?'steps(22)':'cubic-bezier(.18,.75,.25,1)'})
+}
+
+q('.wins section').innerHTML=data.filter(a=>a[6]).map(a=>'<a href="#'+a[0]+'"><small>'+a[7].toUpperCase()+' · TEAM LEAD</small><b>'+a[6]+'</b><small>TEAM PRIZE MONEY</small><span>'+(a[0]==='field'?'Physical rescue':a[0]==='sim'?'Simulated rescue':a[1])+' ↗</span></a>').join('')
+function grid(filter){
+let rows=data.filter(a=>filter==='All'||a[2]===filter)
+q('sup').textContent=rows.length
+q('.tiles').innerHTML=rows.map(a=>'<a class="tile" href="#'+a[0]+'"><div class="media">'+(a[3]?'<img loading="lazy" alt="'+a[1]+'" src="assets/'+(a[0]==="sim"?"medium_world.gif":a[0]==="mcu"?"winning-team-with-judges.webp":a[3]+".jpg")+'">':'<div class="chip">[ '+({mcu:'MCU',hip:'CAD',jainbot:'ROS'})[a[0]]+' ]</div>')+'<small>'+ (a[6]?a[7]+' · '+a[6]+' prize':a[2])+'</small></div><h3><span>↗</span>'+a[1]+'</h3><p>'+a[4]+'</p></a>').join('')
+root.querySelectorAll('.tile').forEach(t=>observer.observe(t));for(let b of q('.filters').children)b.setAttribute('aria-pressed',b.textContent===filter)}
+grid('All')
+function route(){
+let id=location.hash.slice(1).replace(/^rover$/,'jainbot'),a=data.find(a=>a[0]===id),panel=q('.case')
+root.querySelectorAll('video').forEach(v=>v.pause());if(!a)panel.replaceChildren();q('.overview').hidden=!!a;panel.hidden=!a
+if(a)panel.innerHTML='<a href="#work">← Back to projects</a><h2>'+a[1]+'</h2><small>'+a[2]+(a[6]?' / '+a[7]+' · Team prize money: '+a[6]:'')+'</small><p>'+a[5]+'</p>'+window.projectMedia(a)
+if(a)enter(panel);if(id)(['work','about'].includes(id)?q('#'+id):root).scrollIntoView()
+}
+window.addEventListener('hashchange',route);route()
+})()
+</script>
+</div></body></html>
