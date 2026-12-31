@@ -86,26 +86,31 @@
 #uj-home.v3 .wins span{grid-column:1/-1}
 #uj-home .tile[href="#sut"] img{object-position:center}
 @container(max-width:600px){#uj-home .feature video{width:100%;height:auto}#uj-home .wins small{font-size:10px;letter-spacing:0}}
-#uj-home :is(.heading,.case,.tiles,#about){position:relative}
-#uj-home :is(.heading,.case,#about):after{content:"";position:absolute;right:0;bottom:0;width:clamp(95px,14cqw,180px);aspect-ratio:208/120;background:var(--garden) center/contain no-repeat;image-rendering:pixelated;pointer-events:none}
-#uj-home #about:after{background-image:var(--hello);width:clamp(140px,20cqw,245px)}
-#uj-home .case:after{background-image:var(--floatbot);top:0;bottom:auto;width:115px;transform:translateY(-24px)}
-#uj-home #about p{width:74%}
-#uj-home .tiles:after,#uj-home .tiles:before{content:"";position:absolute;top:8%;bottom:0;width:min(130px,calc((100cqw - 100%)/2));left:100%;background:var(--floatbot) 0 0/100% auto no-repeat,var(--garden) 0 64%/100% auto no-repeat;image-rendering:pixelated;opacity:.58;pointer-events:none}
-#uj-home .tiles:before{left:auto;right:100%;top:27%;background-image:var(--garden),var(--hello)}
-#uj-home .case{padding-bottom:100px;background:var(--garden) right bottom/150px auto no-repeat}
-@container(max-width:800px){#uj-home #about p{width:100%}#uj-home #about{padding-bottom:86px}#uj-home .tiles:after,#uj-home .tiles:before{display:none}}
+#uj-home #coast canvas,#uj-home #depth{display:block;position:static;width:100%;height:clamp(185px,20vw,320px);object-fit:fill}
+#uj-home #depth{height:clamp(95px,10vw,165px);margin-top:28px}
+#uj-home #coast{background:#163f39;color:#fffbe2}
+#uj-home #coast:focus-visible{outline:3px solid #efaa38;outline-offset:-3px}
+#uj-home .pad{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:9px 5%;gap:8px;font:bold 14px monospace}
+#uj-home .pad button{background:#305e54;min-height:44px;min-width:44px;padding:7px 12px;touch-action:none;user-select:none}
+#uj-home .pad button:first-child{background:#ffdc76;color:#163f39}
+#uj-home .pad button:active{transform:translateY(2px)}
+#uj-home .pad span{font:12px monospace}
+#uj-home .award{padding:25px 0;border-top:1px solid var(--line)}
+#uj-home .award h3{margin:6px 0}
+#uj-home .award a{text-decoration:underline}
+@container(max-width:720px){#uj-home .pad span{display:none}#uj-home .pad{justify-content:center}#uj-home output{width:100%;text-align:center}}
 </style><link rel="stylesheet" href="cases.css">
 <header><a href="#home" class="logo">UJ.</a><nav><a href="#work">Projects</a><a href="#about">About</a><a href="mailto:utkrishtjain2000@gmail.com">Contact ↗</a></nav></header>
 <div class="overview">
 <div class="hero"><canvas width="208" height="120" aria-label="A waving humanoid, a sprouting rover and a hovering drone among plants"></canvas>
 <section><div class="intro"><small>HUMANOID ROBOTICS</small><h1>Utkrisht Jain</h1><p>I’m a PhD researcher at Swinburne University of Technology. I develop conversational systems for humanoid robots and build autonomous vehicles.</p>
-<div class="links"><a class="cta" href="resume.html" target="_blank">Résumé ↗</a><a href="https://www.linkedin.com/in/kjainn/" target="_blank">LinkedIn ↗</a><a href="https://github.com/Utkrisht696">GitHub ↗</a><a href="mailto:utkrishtjain2000@gmail.com">Email ↗</a></div></div></section></div>
-<section class="feature"><video controls playsinline preload="metadata" poster="assets/coc-still.jpg" src="assets/coc.mp4"></video><div><small>HUMAN–ROBOT INTERACTION</small><h2>SUT-3PO</h2><p>How can a robot remember a conversation when someone returns days later? I study how humanoids recognise speakers, retrieve relevant details and adapt when information changes.</p><a href="#sut">Explore my research ↗</a></div></section><section class="funding"><small>RESEARCH FUNDING</small><p>A <strong>$50,000 grant</strong> from the Barbara Dicker Brain Sciences Foundation supports my research on conversational robotics for people living with dementia.</p></section><div class="wins"><section></section></div>
+<div class="links"><a class="cta" href="Utkrisht-Jain.pdf" target="_blank">Résumé ↗</a><a href="https://www.linkedin.com/in/kjainn/" target="_blank">LinkedIn ↗</a><a href="https://github.com/Utkrisht696">GitHub ↗</a><a href="mailto:utkrishtjain2000@gmail.com">Email ↗</a></div></div></section></div>
+<section class="feature"><video controls playsinline preload="metadata" poster="assets/coc-still.jpg" src="assets/coc.mp4"></video><div><small>HUMAN–ROBOT INTERACTION</small><h2>SUT-3PO</h2><p>How can a robot remember a conversation when someone returns days later? I study how humanoids recognise speakers, retrieve relevant details and adapt when information changes.</p><a href="#sut">Explore my research ↗</a></div></section><section class="funding"><small>RESEARCH FUNDING</small><p>A <strong>$50,000 grant</strong> from the Barbara Dicker Brain Sciences Foundation supports my research on conversational robotics for people living with dementia.</p></section><section class="award"><small>SWINBURNE UNIVERSITY OF TECHNOLOGY · 2026</small><h3>Vice-Chancellor’s Empowered Award</h3><p>I was a team recipient for Swinburne’s partnership with Richmond Football Club. A humanoid robot delivered the AFL match ball at the MCG. The activation reached over 41,000 spectators, 422,000 broadcast viewers and 88,000 social media users. <a href="https://www.swinburne.edu.au/news/2026/12/2026-vice-chancellors-awards/">Award announcement ↗</a></p></section><div class="wins"><section></section></div>
+<div id="coast" role="region" aria-label="Coastal run. Drive with left and right arrows, jump with up or space. Collect three power cells and reach the yellow pad." tabindex="0"><canvas aria-hidden="true"></canvas><div class="pad"><output aria-live="polite"></output><span>← → Drive · ↑ Jump · Reach the launch pad</span><div><button>Play</button> <button aria-label="Drive left">←</button> <button>Jump</button> <button aria-label="Drive right">→</button></div></div></div>
 <section id="work"><div class="heading"><h2>Projects <sup style="font:14px monospace"></sup></h2><div class="filters"></div></div><div class="tiles"></div></section>
 <section id="about"><div class="heading"><h2>About me</h2></div><p style="max-width:68ch">My work spans mechanical design, embedded control and robot perception. I led Wolf Brigade through both stages of the IEEE search and rescue competition, developed navigation systems for NU Marine and created ROS Zero to Hero for university students. My commissions include a mobile robot platform for AUSONIQ and kinetic sculpture for artist a German artist.</p></section></div>
 <section class="case" hidden></section>
-<footer><a href="mailto:utkrishtjain2000@gmail.com">utkrishtjain2000@gmail.com ↗</a><a href="#home">Back to top ↑</a></footer>
+<canvas id="depth" aria-hidden="true"></canvas><footer><a href="mailto:utkrishtjain2000@gmail.com">utkrishtjain2000@gmail.com ↗</a><a href="#home">Back to top ↑</a></footer>
 <script src="projects.js"></script>
 <script>
 (()=>{
@@ -166,13 +171,6 @@ function scout(x,b,t){
  eyes(x,a-6,5,t%10>9.6)
  r(x-5,a+9,11,3,M)
 }
-function decoration(name,draw){
- g.clearRect(0,0,208,120);draw()
- root.style.setProperty('--'+name,'url('+canvas.toDataURL()+')')
-}
-decoration('garden',()=>{pot(30,115,28);rover(99,111,0);pot(158,115,46);pot(181,115,17)})
-decoration('floatbot',()=>{scout(109,61,0);pot(170,110,30);pot(45,110,17)})
-decoration('hello',()=>{pot(48,114,32);greet(99,112,0);pot(176,114,21)})
 function paint(t=0){
 let p=Math.min(1,scrollY/Math.max(150,q('.hero').offsetHeight*.75))
 g.clearRect(0,0,208,120)
@@ -188,14 +186,12 @@ for(let [x,y] of [[73,49],[183,19],[49,55],[136,35]]){
  r(x-3,y,7,1,O);r(x,y-3,1,7,O);r(x-1,y-1,3,3,Y)
 }
 }
+const reduce=matchMedia('(prefers-reduced-motion:reduce)')
 let last=0
 function animate(now){
- if(!reduce.matches&&now-last>80&&canvas.getBoundingClientRect().bottom>0&&!q('.overview').hidden){
- paint(now/410);last=now
- }
+ if(!reduce.matches&&now-last>80&&!q('.overview').hidden&&canvas.getBoundingClientRect().bottom>0){paint(now/410);last=now}
  requestAnimationFrame(animate)
 }
-const reduce=matchMedia('(prefers-reduced-motion:reduce)')
 paint();requestAnimationFrame(animate)
 const observer=new IntersectionObserver(entries=>{for(let e of entries)if(e.isIntersecting){
 let el=e.target;observer.unobserve(el);if(!reduce.matches)el.animate([[{transform:'scale(.83)',opacity:0},{transform:'none',opacity:1}],[{transform:'translateX(65px)',opacity:0},{transform:'none',opacity:1}],[{transform:'translateY(70px)',opacity:0},{transform:'none',opacity:1}],[{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0)'}],[{transform:'translateY(-55px)',opacity:0},{transform:'none',opacity:1}]][mode],{duration:520,delay:60*(Array.from(el.parentNode.children).indexOf(el)%3),easing:'ease-out',fill:'backwards'})
@@ -222,4 +218,4 @@ if(a)enter(panel);if(id)(['work','about'].includes(id)?q('#'+id):root).scrollInt
 window.addEventListener('hashchange',route);route()
 })()
 </script>
-</div></body></html>
+<script src="coast.js"></script></div></body></html>
