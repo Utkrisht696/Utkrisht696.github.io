@@ -15,7 +15,7 @@
 #uj-home .logo{background:var(--ink);color:var(--gold);padding:6px 11px;box-shadow:3px 3px #84aa86;font-size:18px}
 #uj-home .hero{position:relative;background:linear-gradient(#d4ede2,#eef4d9);overflow:hidden;border-block:1px solid var(--line)}
 #uj-home .intro{position:relative;padding:clamp(36px,5cqw,76px) 0;width:53%}
-#uj-home canvas{position:absolute;width:53%;height:100%;right:0;bottom:0;image-rendering:pixelated}
+#uj-home canvas{position:absolute;width:53%;height:100%;object-fit:contain;object-position:bottom right;right:0;bottom:0;image-rendering:pixelated}
 #uj-home h1{font: bold clamp(42px,7.4cqw,98px)/1.07 Arial;letter-spacing:-.075em;margin:10px 0 16px}
 #uj-home .intro p{max-width:440px;font-size:clamp(16px,1.65cqw,21px);line-height:1.4}
 #uj-home .links{margin-top:24px;gap:20px}
@@ -50,7 +50,7 @@
 #uj-home a:hover{text-decoration:underline}
 #uj-home [hidden]{display:none!important}
 @container(max-width:800px){#uj-home .tiles{grid-template-columns:repeat(2,1fr)}#uj-home .links{gap:12px}}
-@container(max-width:630px){#uj-home .intro{width:100%;padding-bottom:170px}#uj-home canvas{width:100%;height:175px}#uj-home header{gap:5px}#uj-home nav{gap:12px}#uj-home .wins small{font-size:9px;letter-spacing:0}#uj-home .wins section{padding:16px 0}#uj-home .wins a{align-content:start}#uj-home .heading{margin-top:24px}#uj-home .filters button{padding:8px}#uj-home .tiles{gap:20px 10px}#uj-home h3{font-size:18px}#uj-home .tile p{font-size:13px}#uj-home .media small{font-size:9px;left:3px;bottom:3px;padding:2px 4px}#uj-home .media{aspect-ratio:1.23}}
+@container(max-width:630px){#uj-home .intro{width:100%;padding-bottom:170px}#uj-home canvas{width:100%;height:175px;object-position:bottom center}#uj-home header{gap:5px}#uj-home nav{gap:12px}#uj-home .wins small{font-size:9px;letter-spacing:0}#uj-home .wins section{padding:16px 0}#uj-home .wins a{align-content:start}#uj-home .heading{margin-top:24px}#uj-home .filters button{padding:8px}#uj-home .tiles{gap:20px 10px}#uj-home h3{font-size:18px}#uj-home .tile p{font-size:13px}#uj-home .media small{font-size:9px;left:3px;bottom:3px;padding:2px 4px}#uj-home .media{aspect-ratio:1.23}}
 #uj-home .selector{display:flex;justify-content:center;gap:5px;flex-wrap:wrap;padding:9px;background:#e0ebdf;font:bold 13px monospace}
 #uj-home .selector a{padding:10px}
 #uj-home .selector [aria-current=true]{background:#173e34;color:#ffdc76}
@@ -86,10 +86,19 @@
 #uj-home.v3 .wins span{grid-column:1/-1}
 #uj-home .tile[href="#sut"] img{object-position:center}
 @container(max-width:600px){#uj-home .feature video{width:100%;height:auto}#uj-home .wins small{font-size:10px;letter-spacing:0}}
+#uj-home :is(.heading,.case,.tiles,#about){position:relative}
+#uj-home :is(.heading,.case,#about):after{content:"";position:absolute;right:0;bottom:0;width:clamp(95px,14cqw,180px);aspect-ratio:208/120;background:var(--garden) center/contain no-repeat;image-rendering:pixelated;pointer-events:none}
+#uj-home #about:after{background-image:var(--hello);width:clamp(140px,20cqw,245px)}
+#uj-home .case:after{background-image:var(--floatbot);top:0;bottom:auto;width:115px;transform:translateY(-24px)}
+#uj-home #about p{width:74%}
+#uj-home .tiles:after,#uj-home .tiles:before{content:"";position:absolute;top:8%;bottom:0;width:min(130px,calc((100cqw - 100%)/2));left:100%;background:var(--floatbot) 0 0/100% auto no-repeat,var(--garden) 0 64%/100% auto no-repeat;image-rendering:pixelated;opacity:.58;pointer-events:none}
+#uj-home .tiles:before{left:auto;right:100%;top:27%;background-image:var(--garden),var(--hello)}
+#uj-home .case{padding-bottom:100px;background:var(--garden) right bottom/150px auto no-repeat}
+@container(max-width:800px){#uj-home #about p{width:100%}#uj-home #about{padding-bottom:86px}#uj-home .tiles:after,#uj-home .tiles:before{display:none}}
 </style><link rel="stylesheet" href="cases.css">
 <header><a href="#home" class="logo">UJ.</a><nav><a href="#work">Projects</a><a href="#about">About</a><a href="mailto:utkrishtjain2000@gmail.com">Contact ↗</a></nav></header>
 <div class="overview">
-<div class="hero"><canvas width="208" height="120" aria-label="Pixel robotics studio with plants"></canvas>
+<div class="hero"><canvas width="208" height="120" aria-label="A waving humanoid, a sprouting rover and a hovering drone among plants"></canvas>
 <section><div class="intro"><small>HUMANOID ROBOTICS</small><h1>Utkrisht Jain</h1><p>I’m a PhD researcher at Swinburne University of Technology. I develop conversational systems for humanoid robots and build autonomous vehicles.</p>
 <div class="links"><a class="cta" href="resume.html" target="_blank">Résumé ↗</a><a href="https://www.linkedin.com/in/kjainn/" target="_blank">LinkedIn ↗</a><a href="https://github.com/Utkrisht696">GitHub ↗</a><a href="mailto:utkrishtjain2000@gmail.com">Email ↗</a></div></div></section></div>
 <section class="feature"><video controls playsinline preload="metadata" poster="assets/coc-still.jpg" src="assets/coc.mp4"></video><div><small>HUMAN–ROBOT INTERACTION</small><h2>SUT-3PO</h2><p>How can a robot remember a conversation when someone returns days later? I study how humanoids recognise speakers, retrieve relevant details and adapt when information changes.</p><a href="#sut">Explore my research ↗</a></div></section><section class="funding"><small>RESEARCH FUNDING</small><p>A <strong>$50,000 grant</strong> from the Barbara Dicker Brain Sciences Foundation supports my research on conversational robotics for people living with dementia.</p></section><div class="wins"><section></section></div>
@@ -111,54 +120,83 @@ function disc(x,y,n,c){for(let i=-n;i<=n;i++){let a=Math.round(Math.sqrt(n*n-i*i
 function joint(x,y,n){disc(x,y,n,D);disc(x,y,n-2,W);disc(x,y,n-4,M);disc(x,y,2,Y)}
 function leaf(x,y,h){line(x,y,x,y-h,1,D);for(let j=3;j<h;j+=4){let k=j%8===3?1:-1;for(let i=0;i<7;i++){r(x+k*i,y-j-i,2,4,M);r(x+k*i,y-j-i,2,2,i>4?L:S)}}}
 function pot(x,y,h){leaf(x,y-8,h);leaf(x-5,y-9,h*.6);leaf(x+5,y-9,h*.75);box(x-8,y-11,16,12,O);r(x-9,y-10,18,3,Y)}
-function monitor(x,y){box(x,y,36,24,W);r(x+4,y+4,28,15,D);for(let i=0;i<5;i++)r(x+7+(i%2)*2,y+6+i*2,6+i*3,1,i===1?Y:L);r(x+16,y+24,5,4,D);r(x+10,y+27,17,2,D)}
-function arm(x,y,p){
-let a=x-19+Math.round(17*p),b=y-38-7*p,c=a+39,e=b-15+26*p
-box(x-16,y-8,32,10,W)
-for(let [x1,y1,x2,y2] of [[x,y-9,a,b],[a,b,c,e],[c,e,c+9,e+12]]){
-line(x1,y1,x2,y2,13,D);line(x1,y1,x2,y2,9,Y);line(x1,y1-3,x2,y2-3,2,W)}
-joint(x,y-9,9);joint(a,b,10);joint(c,e,8)
-box(c+1,e+10,17,9,W)
-for(let k of [-1,1]){line(c+9+k*7,e+18,c+9+k*7,e+25,3,D);line(c+9+k*7,e+25,c+9+k*4,e+28,3,D)}
+function eyes(x,y,k,blink){
+ for(let side of [-1,1]){
+ let ex=x+side*k
+ r(ex-2,y,5,blink?1:6,'#a6f5cb')
+ if(!blink)r(ex-1,y,2,2,W)
+ }
+ r(x-3,y+7,7,1,L);r(x-4,y+6,1,1,L);r(x+4,y+6,1,1,L)
 }
-function paint(){
+function greet(x,b,t){
+ const wave=Math.round(5*Math.sin(t)),blink=t%12>11.5
+ for(let side of [-1,1]){
+ const a=x+side*9
+ box(a-5,b-19,11,18,W);box(a-7,b-7,15,8,Y)
+ }
+ box(x-16,b-42,33,28,W);box(x-10,b-36,21,12,M)
+ r(x-6,b-32,4,4,Y);r(x+1,b-32,6,2,L)
+ line(x-17,b-37,x-22,b-22,9,D);line(x-17,b-37,x-22,b-22,5,W)
+ joint(x-22,b-20,6)
+ line(x+16,b-36,x+28,b-29,10,D);line(x+16,b-36,x+28,b-29,6,W)
+ line(x+28,b-29,x+31+wave,b-47,9,D);line(x+28,b-29,x+31+wave,b-47,5,Y)
+ joint(x+28,b-29,6)
+ let hx=x+31+wave
+ for(let i=-1;i<2;i++)r(hx+i*5-1,b-58+Math.abs(i)*2,3,10,D)
+ box(hx-7,b-51,15,10,W)
+ r(x-1,b-79,3,10,D);disc(x,b-80,4,D);disc(x,b-80,2,Y)
+ box(x-25,b-61,51,12,Y);box(x-21,b-72,43,31,W)
+ r(x-17,b-66,35,20,D);r(x-15,b-64,31,2,M)
+ eyes(x,b-60,9,blink)
+}
+function rover(x,b,t){
+ box(x-22,b-23,45,18,Y)
+ for(let i of [-1,1])joint(x+i*13,b-7,9)
+ box(x-15,b-42,31,22,W);r(x-12,b-38,25,15,D)
+ eyes(x,b-35,6,t%8>7.5)
+ r(x-1,b-49,2,8,D);leaf(x,b-45,8)
+}
+function scout(x,b,t){
+ let a=b+Math.round(3*Math.sin(t))
+ for(let k of [-1,1]){
+ line(x+k*9,a-7,x+k*17,a-13,4,D)
+ r(x+k*17-8,a-16,17,2,M);r(x+k*17-3,a-15,6,4,Y)
+ }
+ box(x-14,a-12,29,21,Y);r(x-11,a-8,23,14,D)
+ eyes(x,a-6,5,t%10>9.6)
+ r(x-5,a+9,11,3,M)
+}
+function decoration(name,draw){
+ g.clearRect(0,0,208,120);draw()
+ root.style.setProperty('--'+name,'url('+canvas.toDataURL()+')')
+}
+decoration('garden',()=>{pot(30,115,28);rover(99,111,0);pot(158,115,46);pot(181,115,17)})
+decoration('floatbot',()=>{scout(109,61,0);pot(170,110,30);pot(45,110,17)})
+decoration('hello',()=>{pot(48,114,32);greet(99,112,0);pot(176,114,21)})
+function paint(t=0){
 let p=Math.min(1,scrollY/Math.max(150,q('.hero').offsetHeight*.75))
 g.clearRect(0,0,208,120)
 for(let i=0;i<7;i++){r(28+i*29,0,1,99,'#bddbc9');r(25,7+i*15,183,1,'#bddbc9')}
 r(20,99,188,21,'#acccaa');r(20,99,188,2,M)
 for(let i=0;i<5;i++)r(20,105+i*5,188,1,S)
 for(let i=0;i<30;i++){g.globalAlpha=1-i/30;r(i,0,1,120,'#e1f1dd')}g.globalAlpha=1
-for(let x of [39,179]){r(x,0,1,14,M);r(x-6,13,13,6,O);r(x-7,12,15,3,Y);for(let k=-6;k<=6;k+=3){let h=9+(k*k+4)%13;r(x+k,16,1,h,M);for(let j=0;j<h;j+=4)r(x+k+(j%8?-2:0),16+j,3,3,j%8?S:M)}}
-if(mode===0||mode===3){
-r(32,91,165,5,D);r(33,91,163,2,Y);for(let x of [39,181])r(x,96,6,24,D)
-monitor(49,62);pot(183,90,20);pot(28,114,19)
-if(mode===0){arm(112,89,p);box(138,76,20,15,W);r(144,81,8,5,D);r(146,82,2,2,Y)}
-else{
-box(96,23,60,66,M);for(let i=0;i<8;i++){r(101,30+i*7,49,1,L);r(101+i*7,30,1,53,L)}
-for(let x of [104,147])for(let y of [31,80])disc(x,y,2,Y)
-for(let j=0;j<8;j++){r(109,41+j*4,34,2,W);r(111+j*4,38,2,36,W)}
-box(113,41,26,30,D);r(118,48,16,14,M);r(121,51,10,8,Y)
-let h=24+p*62;r(89,h,75,2,Y);r(89,h+2,75,1,W);r(85,h-3,5,8,D);r(163,h-3,5,8,D)
-}}
-if(mode===1){
-for(let i=0;i<8;i++){let x=12+(i*34+260-Math.round(p*56))%260;r(x,93,18,2,B);r(x,89,2,5,B)}
-let x=76+p*52;box(x-30,63,64,26,Y);box(x-20,49,41,17,W);r(x-14,53,31,8,D);for(let k of [-1,1]){r(x+k*8,55,4,4,L);joint(x+22*k,90,13);line(x+22*k,90,x+22*k+6*Math.sin(p*11),90+6*Math.cos(p*11),2,Y)}
-r(x-4,39,9,10,D);box(x-11,31,23,11,W);r(x-9,36,19,3,D);r(x-6,36,4,2,Y);for(let i=0;i<6;i++)r(x-14+i*5,69,2,7,M)
-pot(184,108,31);pot(32,114,14)}
-if(mode===2){
-for(let j=0;j<3;j++)for(let i=0;i<208;i+=3){let h=82+j*9+6*Math.sin(i/15+j+p);r(i,h,3,120-Math.floor(h),[A,S,M][j])}
-let x=111+21*p,b=56-29*p
-for(let k of [-1,1]){line(x,b,x+k*37,b-8,6,D);box(x+k*37-5,b-16,11,13,Y);r(x+k*37-19,b-18,39,2,D);line(x+k*12,b+6,x+k*20,b+23,3,D);r(x+k*20-6,b+22,14,3,D)}
-box(x-22,b-9,45,19,W);r(x-17,b-4,35,6,Y);box(x-8,b+7,17,13,M);disc(x,b+13,5,D);disc(x,b+13,2,L)
-for(let i=0;i<10;i++)r(x-4+Math.sin(i)*4,b+26+i*5,2,2,W)
-pot(32,114,19);pot(184,115,26)}
-if(mode===4){
-for(let x of [61,158]){r(x,0,8,110,M);r(x+2,0,2,110,W);for(let i=0;i<10;i++)r(x+1,(i*12+p*40)%108,6,2,D)}
-let b=96-24*p;box(57,b,114,10,Y);box(98,b-38,31,31,W);box(92,b-64,43,27,Y);r(96,b-58,35,14,D);for(let k of [-1,1]){r(112+k*9,b-54,4,6,L);joint(113+k*18,b-30,7);box(109+k*21,b-25,9,17,W);box(107+k*9,b-10,13,11,M)}
-r(112,b-73,2,10,D);disc(113,b-73,3,O);r(106,b-29,14,9,M);r(109,b-27,8,3,Y);pot(38,113,27);pot(185,107,16)}
+for(let x of [39,155]){r(x,0,1,14,M);r(x-6,13,13,6,O);r(x-7,12,15,3,Y);for(let k=-6;k<=6;k+=3){let h=9+(k*k+4)%13;r(x+k,16,1,h,M);for(let j=0;j<h;j+=4)r(x+k+(j%8?-2:0),16+j,3,3,j%8?S:M)}}
+pot(25,115,23);pot(194,116,32);pot(169,111,12)
+r(42,109,44,2,M);r(88,106,52,2,M)
+rover(62+Math.round(5*p),106,t);greet(110,104,t);scout(178,55-7*p,t)
+for(let [x,y] of [[73,49],[183,19],[49,55],[136,35]]){
+ r(x-3,y,7,1,O);r(x,y-3,1,7,O);r(x-1,y-1,3,3,Y)
 }
-paint();window.addEventListener('scroll',paint,{passive:true});window.addEventListener('resize',paint)
+}
+let last=0
+function animate(now){
+ if(!reduce.matches&&now-last>80&&canvas.getBoundingClientRect().bottom>0&&!q('.overview').hidden){
+ paint(now/410);last=now
+ }
+ requestAnimationFrame(animate)
+}
 const reduce=matchMedia('(prefers-reduced-motion:reduce)')
+paint();requestAnimationFrame(animate)
 const observer=new IntersectionObserver(entries=>{for(let e of entries)if(e.isIntersecting){
 let el=e.target;observer.unobserve(el);if(!reduce.matches)el.animate([[{transform:'scale(.83)',opacity:0},{transform:'none',opacity:1}],[{transform:'translateX(65px)',opacity:0},{transform:'none',opacity:1}],[{transform:'translateY(70px)',opacity:0},{transform:'none',opacity:1}],[{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0)'}],[{transform:'translateY(-55px)',opacity:0},{transform:'none',opacity:1}]][mode],{duration:520,delay:60*(Array.from(el.parentNode.children).indexOf(el)%3),easing:'ease-out',fill:'backwards'})
 }},{threshold:.08})
